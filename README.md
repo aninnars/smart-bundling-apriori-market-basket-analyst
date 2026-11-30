@@ -7,6 +7,12 @@ Projek analisis keranjang belanja (*Market Basket Analysis*) pada data transaksi
 
 ---
 
+## Latar Belakang
+
+Toko roti seringkali memiliki produk unggulan (*Fast Moving*) dan produk yang jarang dilirik (*Slow Moving*). Jika dibiarkan, produk lambat ini berisiko menjadi *dead stock*. Projek ini menggunakan pendekatan *Data-Driven* dengan Algoritma Apriori dan analisis Lift untuk memahami pola pembelian konsumen sekaligus memasangkan produk lambat maupun kategori pelengkap (`Pantry & Extras`, `Merchandise`, `Event`) dengan produk pemicu trafik (*Hero Products*).
+
+---
+
 ## Ringkasan Dataset
 
 - **File:** `bread basket in london.csv`
